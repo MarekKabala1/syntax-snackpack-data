@@ -1,10 +1,24 @@
 {
   "metadata": {
-    "lastUpdated": "2026-09-01T02:11:07.591Z",
-    "totalIssues": 70,
+    "lastUpdated": "2026-10-01T02:36:55.634Z",
+    "totalIssues": 72,
     "version": "1.0.0"
   },
   "issues": [
+    {
+      "id": "25968667",
+      "title": "Snack Pack: What's Jev?",
+      "date": "2026-09-18T00:00:00.000Z",
+      "url": "https://syntax.fm/snackpack/25968667",
+      "issueNumber": "25968667"
+    },
+    {
+      "id": "25749064",
+      "title": "Snack Pack: Wes rebuilt X from memory",
+      "date": "2026-09-04T00:00:00.000Z",
+      "url": "https://syntax.fm/snackpack/25749064",
+      "issueNumber": "25749064"
+    },
     {
       "id": "25329890",
       "title": "Snack Pack: There's a black market for AI tokens",
