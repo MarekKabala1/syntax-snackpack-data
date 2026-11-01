@@ -1,10 +1,24 @@
 {
   "metadata": {
-    "lastUpdated": "2026-10-01T02:36:55.634Z",
-    "totalIssues": 72,
+    "lastUpdated": "2026-11-01T02:45:18.738Z",
+    "totalIssues": 74,
     "version": "1.0.0"
   },
   "issues": [
+    {
+      "id": "26549755",
+      "title": "Snack Pack: You need to check out Pi Durable",
+      "date": "2026-10-23T00:00:00.000Z",
+      "url": "https://syntax.fm/snackpack/26549755",
+      "issueNumber": "26549755"
+    },
+    {
+      "id": "26312003",
+      "title": "Snack Pack: Nostalgia Always Wins",
+      "date": "2026-10-09T00:00:00.000Z",
+      "url": "https://syntax.fm/snackpack/26312003",
+      "issueNumber": "26312003"
+    },
     {
       "id": "25968667",
       "title": "Snack Pack: What's Jev?",
