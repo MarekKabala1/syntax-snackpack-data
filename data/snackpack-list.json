@@ -1,10 +1,24 @@
 {
   "metadata": {
-    "lastUpdated": "2026-11-01T02:45:18.738Z",
-    "totalIssues": 74,
+    "lastUpdated": "2026-12-01T12:28:38.412Z",
+    "totalIssues": 76,
     "version": "1.0.0"
   },
   "issues": [
+    {
+      "id": "27140652",
+      "title": "Snack Pack: Write Once, Deploy Everywhere",
+      "date": "2026-11-20T00:00:00.000Z",
+      "url": "https://syntax.fm/snackpack/27140652",
+      "issueNumber": "27140652"
+    },
+    {
+      "id": "26843383",
+      "title": "Snack Pack: Reddit is locking its doors",
+      "date": "2026-11-06T00:00:00.000Z",
+      "url": "https://syntax.fm/snackpack/26843383",
+      "issueNumber": "26843383"
+    },
     {
       "id": "26549755",
       "title": "Snack Pack: You need to check out Pi Durable",
